@@ -1,0 +1,3 @@
+这是一个项目的说明文件，现在的问题是没有写和实体串口绑定的功能
+其实这就是一个假的IDLE哈哈哈哈哈哈
+2026 GaryFred（NahidaFred in Github）All R. T.
